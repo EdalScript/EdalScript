@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I’m Edgar!</h1>
+<h1 align="center">👋 Hi, I’m Edgar, but I usually go by Ed</h1>
 
 <br/>
 <h4> A bit about me: </h4>
